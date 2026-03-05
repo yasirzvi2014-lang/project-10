@@ -1,0 +1,44 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color:black;
+    color:silver;
+}
+
+h1 {
+    color:silver;
+}
+
+a {
+    color: silver;
+    text-decoration: none;
+}
+
+a:hover {
+    color:gold;
+}
+
+ul > li {
+    font-weight:bold;
+}
+
+h1 + p {
+    background-color:silver;
+    border-radius:3px;
+}
+
+ul li:hover {
+    color:gold;
+}
+
+ul li:nth-child(3) {
+    color:gold;
+}
+
+p:not(:first-of-type) {
+    text-decoration:overline, underline;
+}
+
+p::first-letter {
+    font-size:175%;
+    color:gold;
+}
